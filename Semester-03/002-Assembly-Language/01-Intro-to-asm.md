@@ -1,30 +1,41 @@
-# 1. Introduction to Assembly Language
 
-## What is Assembly Language?
+# Introduction to Assembly Language
+
+## 1. What is Assembly Language?
 
 Assembly Language is a low-level programming language that is used to communicate with the computer's processor through instructions.
 
-## How does Assembly Language look?
+## 2. How does Assembly Language look?
 
-Assembly Language looks like English words or mnemonics used to write instructions for the computer's processor.
+Assembly Language looks like English-like words called **mnemonics**, which are used to represent instructions for the processor.
 
-## Characteristics of Assembly Language
+## 3. What are the characteristics of Assembly Language?
 
 1. It is a low-level programming language.
-2. It communicates with the processor.
-3. It provides direct access to processor resources.
+2. It is closely related to machine language.
+3. It provides direct access to processor registers and resources.
 4. It helps create efficient programs for specific tasks.
-5. It is easier to read and understand than binary instructions.
+5. It is easier to read and understand than machine language.
 
-## What is an Assembler?
+## 4. What is an Assembler?
 
-An Assembler is a program that converts Assembly Language instructions into machine code (binary).
+An Assembler is a system program that converts Assembly Language instructions into machine code (binary).
 
-## Example of Assembly Language
+## 5. Example of Assembly Language Code
 
-`MOV AL, 5`
+```asm
+MOV AX, 5
+MOV BX, 10
+ADD AX, BX
+```
 
-This instruction moves the value 5 into the AL register.
+### Explanation
+
+- `MOV AX, 5` – Stores 5 in register AX.
+- `MOV BX, 10` – Stores 10 in register BX.
+- `ADD AX, BX` – Adds the values of AX and BX and stores the result in AX.
+
+**Output:** AX = 15
 
 ---
 
